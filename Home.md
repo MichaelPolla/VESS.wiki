@@ -13,8 +13,6 @@ Books :
 
 * Deviens un ninja avec Angular 2 (à commander) : https://books.ninja-squad.com/angular2
 
-* Switching to Angular 2 (Pas mal) https://www.amazon.com/Switching-Angular-2-Minko-Gechev-ebook/dp/B0171UHKYA/?_encoding=UTF8&camp=1789&creative=9325&keywords=angular%202&linkCode=ur2&qid=1453362363&sr=8-3&tag=angu2-20&linkId=TDB2BZ7O2B2VASQO
-
 
 ### Ionic 2
 
