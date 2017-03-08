@@ -43,6 +43,19 @@ Books:
 `ionic serve -c` : launch in browser, `-c` (--consolelogs) to show logs also in console.
 `ionic emulate android|ios` 
 
+### Cordova
+#### Updating plugins  
+There's apparently no automatic way to update plugins, nor a command to update all at once.
+
+First, to show the current versions of the installed plugins : `cordova plugin`
+
+Remove the plugin we want to update : `cordova plugin rm __cordova-plugin-name__`
+Install the latest version : `cordova plugin add __cordova-plugin-name__`
+
+
+
+
+
 ### TypeScript
 [Coding guidelines](https://github.com/Microsoft/TypeScript/wiki/Coding-guidelines)  
 [FAQ](https://github.com/Microsoft/TypeScript/wiki/FAQ)  
