@@ -63,7 +63,8 @@ Install the latest version : `cordova plugin add __cordova-plugin-name__`
 
 ### Git
 Rename a folder : `git mv <oldname> <new name>`  
-Cleanup unnecessary files and optimize the local repository : `git gc`
+Cleanup unnecessary files and optimize the local repository : `git gc`  
+[Resetting, Checking-out and Reverting](https://www.atlassian.com/git/tutorials/resetting-checking-out-and-reverting)
 
 
 ### Markdown
