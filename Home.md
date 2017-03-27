@@ -18,9 +18,7 @@ Books :
 
 [Ionic 2 official documentation] (http://ionicframework.com/docs/v2/)
 
-#### General documentation
-
-Books:
+#### Books
 
 * [Mobile App Development with Ionic 2: Cross-Platform Apps with Ionic 2, Angular 2, and Cordova](https://www.amazon.com/Mobile-App-Development-Ionic-Cross-Platform/dp/1491937785/ref=sr_1_1?s=books&ie=UTF8&qid=1480323403&sr=1-1&keywords=Building+Mobile+Apps+with+Ionic+2) (release date jan. 2017)
 
@@ -28,10 +26,11 @@ Books:
 
 * [Lien qui mène vers les livres Ionic 2](https://ionicframework.com/docs/v2/resources/books-and-courses) -> voir livre qui sort en octobre
 
-#### Specific
-[Introduction to lists](https://www.joshmorony.com/an-introduction-to-lists-in-ionic-2/) 
+#### Various documentation
+[Introduction to lists](https://www.joshmorony.com/an-introduction-to-lists-in-ionic-2/)  
 [Simple guide to navigation](https://www.joshmorony.com/a-simple-guide-to-navigation-in-ionic-2/)  
 
+#### Storage
 [Ionic Storage documentation on GitHub] (more complete that the 'official doc' below)(https://github.com/driftyco/ionic-storage/blob/master/README.md)  
 [Storage (Ionic docs)](https://ionicframework.com/docs/v2/storage/)  
 [no more 'query' in Storage - reply from devs](https://github.com/driftyco/ionic/issues/8269#issuecomment-250590367)
@@ -40,6 +39,7 @@ Books:
 [How to use PouchDB + SQLite in Ionic2](http://gonehybrid.com/how-to-use-pouchdb-sqlite-for-local-storage-in-ionic-2/)  
 [Use SQLite in Ionic2](https://www.thepolyglotdeveloper.com/2015/12/use-sqlite-in-ionic-2-instead-of-local-storage/)
 
+#### Commands
 `ionic serve -c` : launch in browser, `-c` (--consolelogs) to show logs also in console.
 `ionic emulate android|ios` 
 
@@ -64,7 +64,7 @@ Install the latest version : `cordova plugin add __cordova-plugin-name__`
 ### Git
 Rename a folder : `git mv <oldname> <new name>`  
 Cleanup unnecessary files and optimize the local repository : `git gc`  
-[Resetting, Checking-out and Reverting](https://www.atlassian.com/git/tutorials/resetting-checking-out-and-reverting)
+[Resetting, Checking-out and Reverting](https://www.atlassian.com/git/tutorials/resetting-checking-out-and-reverting)  
 
 
 ### Markdown
