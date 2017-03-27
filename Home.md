@@ -62,8 +62,8 @@ Install the latest version : `cordova plugin add __cordova-plugin-name__`
 [Do's and Dont's](https://www.typescriptlang.org/docs/handbook/declaration-files/do-s-and-don-ts.html)
 
 ### Git
-
-Rename a folder : `git mv <oldname> <new name>` 
+Rename a folder : `git mv <oldname> <new name>`  
+Cleanup unnecessary files and optimize the local repository : `git gc`
 
 
 ### Markdown
