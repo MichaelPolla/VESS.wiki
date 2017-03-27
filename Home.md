@@ -4,15 +4,11 @@ Welcome to the VESS wiki!
 
 ### Angular 2
 
-Angular 2 doc http://devdocs.io/angular~2_typescript/
+[Angular 2 official documentation](https://angular.io/docs/ts/latest/api/)  
 
 Books :
 
-* Learning Angular 2 (À commander) https://www.amazon.com/gp/product/1785882074/ref=as_li_tl?ie=UTF8&tag=angu2-20&camp=1789&creative=9325&linkCode=as2&creativeASIN=1785882074&linkId=82917fba42d5693833c3acb5233b57ae
-
-
-* Deviens un ninja avec Angular 2 (à commander) : https://books.ninja-squad.com/angular2
-
+* [Deviens un ninja avec Angular 2](https://books.ninja-squad.com/angular2) (à commander)
 
 ### Ionic 2
 
@@ -51,9 +47,6 @@ First, to show the current versions of the installed plugins : `cordova plugin`
 
 Remove the plugin we want to update : `cordova plugin rm __cordova-plugin-name__`
 Install the latest version : `cordova plugin add __cordova-plugin-name__`
-
-
-
 
 
 ### TypeScript
