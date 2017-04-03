@@ -26,6 +26,14 @@ Books :
 [Introduction to lists](https://www.joshmorony.com/an-introduction-to-lists-in-ionic-2/)  
 [Simple guide to navigation](https://www.joshmorony.com/a-simple-guide-to-navigation-in-ionic-2/)  
 
+#### Camera
+[Native Camera Ionic2](https://ionicframework.com/docs/v2/native/camera)
+[Tutorial : 10 minutes with ionic 2 using the camera with ionic-native](http://blog.ionic.io/10-minutes-with-ionic-2-using-the-camera-with-ionic-native)
+
+#### File
+[Native File documentation](https://ionicframework.com/docs/v2/native/file) (eg. for saving taken pictures)
+
+
 #### Storage
 [Ionic Storage documentation on GitHub] (more complete that the 'official doc' below)(https://github.com/driftyco/ionic-storage/blob/master/README.md)  
 [Storage (Ionic docs)](https://ionicframework.com/docs/v2/storage/)  
