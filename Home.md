@@ -35,7 +35,7 @@ Books :
 
 
 #### Storage
-[Ionic Storage documentation on GitHub] (more complete that the 'official doc' below)(https://github.com/driftyco/ionic-storage/blob/master/README.md)  
+[Ionic Storage documentation on GitHub](https://github.com/driftyco/ionic-storage/blob/master/README.md) (more complete that the 'official doc' below)  
 [Storage (Ionic docs)](https://ionicframework.com/docs/v2/storage/)  
 [no more 'query' in Storage - reply from devs](https://github.com/driftyco/ionic/issues/8269#issuecomment-250590367)
 
