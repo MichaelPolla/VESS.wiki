@@ -12,7 +12,7 @@ Books :
 
 ### Ionic 2
 
-[Ionic 2 official documentation] (http://ionicframework.com/docs/v2/)
+[Ionic 2 official documentation](http://ionicframework.com/docs/v2/)
 
 #### Books
 
