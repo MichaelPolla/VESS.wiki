@@ -27,7 +27,7 @@ Books :
 [Simple guide to navigation](https://www.joshmorony.com/a-simple-guide-to-navigation-in-ionic-2/)  
 
 #### Camera
-[Native Camera Ionic2](https://ionicframework.com/docs/v2/native/camera)
+[Native Camera Ionic2](https://ionicframework.com/docs/v2/native/camera)  
 [Tutorial : 10 minutes with ionic 2 using the camera with ionic-native](http://blog.ionic.io/10-minutes-with-ionic-2-using-the-camera-with-ionic-native)
 
 #### File
