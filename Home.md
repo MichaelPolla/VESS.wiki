@@ -22,6 +22,9 @@ Books :
 
 * [Lien qui mène vers les livres Ionic 2](https://ionicframework.com/docs/v2/resources/books-and-courses) -> voir livre qui sort en octobre
 
+#### Resources
+[Ion-icons list](https://ionicframework.com/docs/ionicons/)
+
 #### Various documentation
 [Introduction to lists](https://www.joshmorony.com/an-introduction-to-lists-in-ionic-2/)  
 [Simple guide to navigation](https://www.joshmorony.com/a-simple-guide-to-navigation-in-ionic-2/)  
