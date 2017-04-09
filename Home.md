@@ -10,6 +10,8 @@ Books :
 
 * [Deviens un ninja avec Angular 2](https://books.ninja-squad.com/angular2) (à commander)
 
+___
+
 ### Ionic 2
 
 [Ionic 2 official documentation](http://ionicframework.com/docs/v2/)
@@ -28,6 +30,9 @@ Books :
 #### Various documentation
 [Introduction to lists](https://www.joshmorony.com/an-introduction-to-lists-in-ionic-2/)  
 [Simple guide to navigation](https://www.joshmorony.com/a-simple-guide-to-navigation-in-ionic-2/)  
+  
+[Splash screen & Icon](http://ionicframework.com/docs/v1/cli/icon-splashscreen.html)  
+> The source image’s minimum dimensions should be 2208x2208 px, and its artwork should be centered within the square, knowing that each generated image will be center cropped into landscape and portrait images. The splash screen’s artwork should roughly fit within a center square (1200x1200 px).
 
 #### Camera
 [Ionic2 Native Camera](https://ionicframework.com/docs/v2/native/camera)  
@@ -52,6 +57,7 @@ See also : [cordova-plugin-camera](https://github.com/apache/cordova-plugin-came
 `ionic serve -c` : launch in browser, `-c` (--consolelogs) to show logs also in console.
 `ionic emulate android|ios` 
 
+___ 
 ### Cordova
 #### Updating plugins  
 There's apparently no automatic way to update plugins, nor a command to update all at once.
@@ -61,17 +67,17 @@ First, to show the current versions of the installed plugins : `cordova plugin`
 Remove the plugin we want to update : `cordova plugin rm __cordova-plugin-name__`
 Install the latest version : `cordova plugin add __cordova-plugin-name__`
 
-
+___
 ### TypeScript
 [Coding guidelines](https://github.com/Microsoft/TypeScript/wiki/Coding-guidelines)  
 [FAQ](https://github.com/Microsoft/TypeScript/wiki/FAQ)  
 [Do's and Dont's](https://www.typescriptlang.org/docs/handbook/declaration-files/do-s-and-don-ts.html)
-
+___
 ### Git
 Rename a folder : `git mv <oldname> <new name>`  
 Cleanup unnecessary files and optimize the local repository : `git gc`  
 [Resetting, Checking-out and Reverting](https://www.atlassian.com/git/tutorials/resetting-checking-out-and-reverting)  
 
-
+___
 ### Markdown
 Markdown Cheat Sheet : https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
