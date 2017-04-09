@@ -32,7 +32,8 @@ Books :
 #### Camera
 [Ionic2 Native Camera](https://ionicframework.com/docs/v2/native/camera)  
 See also : [cordova-plugin-camera](https://github.com/apache/cordova-plugin-camera) for more details  
-[Tutorial : 10 minutes with ionic 2 using the camera with ionic-native](http://blog.ionic.io/10-minutes-with-ionic-2-using-the-camera-with-ionic-native)
+[Tutorial : 10 minutes with ionic 2 using the camera with ionic-native](http://blog.ionic.io/10-minutes-with-ionic-2-using-the-camera-with-ionic-native)  
+["The Complete Ionic 2 Images Guide (Capture, Store & Upload)"](https://devdactic.com/ionic-2-images)
 
 #### File
 [Native File documentation](https://ionicframework.com/docs/v2/native/file) (eg. for saving taken pictures)
