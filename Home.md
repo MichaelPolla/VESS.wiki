@@ -43,6 +43,9 @@ See also : [cordova-plugin-camera](https://github.com/apache/cordova-plugin-came
 #### File
 [Native File documentation](https://ionicframework.com/docs/v2/native/file) (eg. for saving taken pictures)
 
+#### Modals
+[Ionic2 docs - Modals](https://ionicframework.com/docs/v2/2.0.0-beta.10/api/components/modal/Modal/)  
+[Alex Disler - Modals in Ionic2](https://alexdisler.com/2016/03/27/modals-in-ionic-framework-2/)  
 
 #### Storage
 [Ionic Storage documentation on GitHub](https://github.com/driftyco/ionic-storage/blob/master/README.md) (more complete that the 'official doc' below)  
@@ -64,7 +67,7 @@ There's apparently no automatic way to update plugins, nor a command to update a
 
 First, to show the current versions of the installed plugins : `cordova plugin`
 
-Remove the plugin we want to update : `cordova plugin rm __cordova-plugin-name__`
+Remove the plugin we want to update : `cordova plugin rm __cordova-plugin-name__`  
 Install the latest version : `cordova plugin add __cordova-plugin-name__`
 
 ___
