@@ -28,8 +28,8 @@ ___
 [Ion-icons list](https://ionicframework.com/docs/ionicons/)
 
 #### Various documentation
-[Introduction to lists](https://www.joshmorony.com/an-introduction-to-lists-in-ionic-2/)  
-[Simple guide to navigation](https://www.joshmorony.com/a-simple-guide-to-navigation-in-ionic-2/)  
+[Introduction to lists](https://www.joshmorony.com/an-introduction-to-lists-in-ionic-2/)\
+[Simple guide to navigation](https://www.joshmorony.com/a-simple-guide-to-navigation-in-ionic-2/)\
   
 [Splash screen & Icon](http://ionicframework.com/docs/v1/cli/icon-splashscreen.html)  
 > The source image’s minimum dimensions should be 2208x2208 px, and its artwork should be centered within the square, knowing that each generated image will be center cropped into landscape and portrait images. The splash screen’s artwork should roughly fit within a center square (1200x1200 px).
@@ -44,8 +44,8 @@ See also : [cordova-plugin-camera](https://github.com/apache/cordova-plugin-came
 [Native File documentation](https://ionicframework.com/docs/v2/native/file) (eg. for saving taken pictures)
 
 #### Modals
-[Ionic2 docs - Modals](https://ionicframework.com/docs/v2/2.0.0-beta.10/api/components/modal/Modal/)  
-[Alex Disler - Modals in Ionic2](https://alexdisler.com/2016/03/27/modals-in-ionic-framework-2/)  
+[Ionic2 docs - Modals](https://ionicframework.com/docs/v2/2.0.0-beta.10/api/components/modal/Modal/)\
+[Alex Disler - Modals in Ionic2](https://alexdisler.com/2016/03/27/modals-in-ionic-framework-2/)\
 
 #### Storage
 [Ionic Storage documentation on GitHub](https://github.com/driftyco/ionic-storage/blob/master/README.md) (more complete that the 'official doc' below)  
@@ -55,6 +55,10 @@ See also : [cordova-plugin-camera](https://github.com/apache/cordova-plugin-came
 [Saving data in Ionic2 (Josh Morony)](https://www.joshmorony.com/a-simple-guide-to-saving-data-in-ionic-2/)  
 [How to use PouchDB + SQLite in Ionic2](http://gonehybrid.com/how-to-use-pouchdb-sqlite-for-local-storage-in-ionic-2/)  
 [Use SQLite in Ionic2](https://www.thepolyglotdeveloper.com/2015/12/use-sqlite-in-ionic-2-instead-of-local-storage/)
+
+#### Email composer
+[Email composer](http://ionicframework.com/docs/native/email-composer/)\
+[Email composer official project page](https://github.com/hypery2k/cordova-email-plugin)
 
 #### Commands
 `ionic serve -c` : launch in browser, `-c` (--consolelogs) to show logs also in console.
