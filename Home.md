@@ -43,6 +43,9 @@ See also : [cordova-plugin-camera](https://github.com/apache/cordova-plugin-came
 #### File
 [Native File documentation](https://ionicframework.com/docs/v2/native/file) (eg. for saving taken pictures)
 
+#### I18n
+[Ngx-translate](https://github.com/ngx-translate/core)
+
 #### Modals
 [Ionic2 docs - Modals](https://ionicframework.com/docs/v2/2.0.0-beta.10/api/components/modal/Modal/)\
 [Alex Disler - Modals in Ionic2](https://alexdisler.com/2016/03/27/modals-in-ionic-framework-2/)\
