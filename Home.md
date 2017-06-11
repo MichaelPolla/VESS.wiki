@@ -18,6 +18,11 @@ ___
 [Ionic 3 release notes](http://blog.ionic.io/ionic-3-0-has-arrived/)\
 [Guide : How to update to Ionic 3](https://forum.ionicframework.com/t/guide-how-to-update-to-ionic-3-x/87516)
 
+#### Install a Native plugin
+
+1. Read the installation instructions in the [Native docs](http://ionicframework.com/docs/native)
+2. Add the plugin to app.module.ts ([Instructions](https://ionicframework.com/docs/native/#Add_Plugins_to_Your_App_Module))
+
 #### Books
 
 * [Mobile App Development with Ionic 2: Cross-Platform Apps with Ionic 2, Angular 2, and Cordova](https://www.amazon.com/Mobile-App-Development-Ionic-Cross-Platform/dp/1491937785/ref=sr_1_1?s=books&ie=UTF8&qid=1480323403&sr=1-1&keywords=Building+Mobile+Apps+with+Ionic+2) (release date jan. 2017)
