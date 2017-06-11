@@ -5,7 +5,7 @@ Welcome to the VESS wiki!
 ### Angular
 
 [Angular 2 official documentation](https://angular.io/docs/ts/latest/api/)\
-[Angular 4.0.0 release notes](http://angularjs.blogspot.ch/2017/03/angular-400-now-available.html)
+[Angular 4.0.0 release notes](http://angularjs.blogspot.ch/2017/03/angular-400-now-available.html)\
 Books :
 
 * [Deviens un ninja avec Angular 2](https://books.ninja-squad.com/angular2) (à commander)
