@@ -49,10 +49,11 @@ See also : [cordova-plugin-camera](https://github.com/apache/cordova-plugin-came
 #### File
 [Native File documentation](https://ionicframework.com/docs/v2/native/file) (eg. for saving taken pictures)
 
-#### Internationalization (I18n)
+#### Internationalization (i18n) and Localization (l10n)
 [Ngx-translate (GitHub)](https://github.com/ngx-translate/core)\
 [Ngx-translate (Ionic docs)](https://ionicframework.com/docs/developer-resources/ng2-translate)\
-[A tutorial](https://ionicthemes.com/tutorials/about/internationalize-and-localize-your-ionic2-app-with-ngtranslate)
+[A tutorial](https://ionicthemes.com/tutorials/about/internationalize-and-localize-your-ionic2-app-with-ngtranslate)\
+[Difference between translate.get and translate.instant](https://github.com/ngx-translate/core/issues/505#issuecomment-294913354)
 
 #### Modals
 [Ionic2 docs - Modals](https://ionicframework.com/docs/v2/2.0.0-beta.10/api/components/modal/Modal/)\
