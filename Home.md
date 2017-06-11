@@ -14,7 +14,7 @@ ___
 
 ### Ionic
 
-[Ionic 2 official documentation](http://ionicframework.com/docs/v2/)\
+[Ionic documentation](http://ionicframework.com/docs/)\
 [Ionic 3 release notes](http://blog.ionic.io/ionic-3-0-has-arrived/)\
 [Guide : How to update to Ionic 3](https://forum.ionicframework.com/t/guide-how-to-update-to-ionic-3-x/87516)
 
