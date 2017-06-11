@@ -14,7 +14,8 @@ ___
 
 ### Ionic 2
 
-[Ionic 2 official documentation](http://ionicframework.com/docs/v2/)
+[Ionic 2 official documentation](http://ionicframework.com/docs/v2/)\
+[Guide : How to update to Ionic 3](https://forum.ionicframework.com/t/guide-how-to-update-to-ionic-3-x/87516)
 
 #### Books
 
@@ -30,7 +31,6 @@ ___
 #### Various documentation
 [Introduction to lists](https://www.joshmorony.com/an-introduction-to-lists-in-ionic-2/)\
 [Simple guide to navigation](https://www.joshmorony.com/a-simple-guide-to-navigation-in-ionic-2/)\
-  
 [Splash screen & Icon](http://ionicframework.com/docs/v1/cli/icon-splashscreen.html)  
 > The source image’s minimum dimensions should be 2208x2208 px, and its artwork should be centered within the square, knowing that each generated image will be center cropped into landscape and portrait images. The splash screen’s artwork should roughly fit within a center square (1200x1200 px).
 
