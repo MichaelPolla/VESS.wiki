@@ -4,12 +4,8 @@ Welcome to the VESS wiki!
 
 ### Angular
 
-[Angular 2 official documentation](https://angular.io/docs/ts/latest/api/)\
+[Angular official documentation](https://angular.io/docs/ts/latest/api/)\
 [Angular 4.0.0 release notes](http://angularjs.blogspot.ch/2017/03/angular-400-now-available.html)\
-Books :
-
-* [Deviens un ninja avec Angular 2](https://books.ninja-squad.com/angular2) (à commander)
-
 ___
 
 ### Ionic
@@ -57,7 +53,7 @@ See also : [cordova-plugin-camera](https://github.com/apache/cordova-plugin-came
 
 #### Modals
 [Ionic2 docs - Modals](https://ionicframework.com/docs/v2/2.0.0-beta.10/api/components/modal/Modal/)\
-[Alex Disler - Modals in Ionic2](https://alexdisler.com/2016/03/27/modals-in-ionic-framework-2/)\
+[Alex Disler - Modals in Ionic2](https://alexdisler.com/2016/03/27/modals-in-ionic-framework-2/)
 
 #### Storage
 [Ionic Storage documentation on GitHub](https://github.com/driftyco/ionic-storage/blob/master/README.md) (more complete that the 'official doc' below)  
@@ -73,9 +69,9 @@ See also : [cordova-plugin-camera](https://github.com/apache/cordova-plugin-came
 [Email composer official project page](https://github.com/hypery2k/cordova-email-plugin)
 
 #### Commands
-`ionic serve -c` : launch in browser, `-c` (--consolelogs) to show logs also in console.
-`ionic emulate android|ios` 
-
+`ionic serve -c` : launch in browser, `-c` (--consolelogs) to show logs also in console.\
+`ionic emulate android|ios`\
+`ionic cordova run android|ios`
 ___ 
 ### Cordova
 #### Updating plugins  
