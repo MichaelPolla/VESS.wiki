@@ -5,7 +5,7 @@ Welcome to the VESS wiki!
 ### Angular
 
 [Angular official documentation](https://angular.io/docs/ts/latest/api/)\
-[Angular 4.0.0 release notes](http://angularjs.blogspot.ch/2017/03/angular-400-now-available.html)\
+[Angular 4.0.0 release notes](http://angularjs.blogspot.ch/2017/03/angular-400-now-available.html)
 ___
 
 ### Ionic
