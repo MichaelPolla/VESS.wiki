@@ -50,7 +50,8 @@ See also : [cordova-plugin-camera](https://github.com/apache/cordova-plugin-came
 [Ngx-translate (Ionic docs)](https://ionicframework.com/docs/developer-resources/ng2-translate)\
 [A tutorial](https://ionicthemes.com/tutorials/about/internationalize-and-localize-your-ionic2-app-with-ngtranslate)\
 [Difference between translate.get and translate.instant](https://github.com/ngx-translate/core/issues/505#issuecomment-294913354)\
-[Angulare-translate, another Angular translation module](https://angular-translate.github.io/)
+[Angular-translate, another Angular translation module](https://angular-translate.github.io/)\
+[Variable replacement](https://angular-translate.github.io/docs/#/guide/06_variable-replacement)
 
 #### Modals
 [Ionic2 docs - Modals](https://ionicframework.com/docs/v2/2.0.0-beta.10/api/components/modal/Modal/)\
