@@ -43,7 +43,15 @@ See also : [cordova-plugin-camera](https://github.com/apache/cordova-plugin-came
 ["The Complete Ionic 2 Images Guide (Capture, Store & Upload)"](https://devdactic.com/ionic-2-images)
 
 #### File
-[Native File documentation](https://ionicframework.com/docs/v2/native/file) (eg. for saving taken pictures)
+[Native File documentation](https://ionicframework.com/docs/v2/native/file) (eg. for saving taken pictures)\
+
+##### File locations
+[Where to store files](https://github.com/apache/cordova-plugin-file#where-to-store-files)\
+**Android**
+`Cordova.file.externalDataDirectory` : file:///storage/emulated/0/Android/data/com.ionicframework.vessXXXXXX/files ; visible by file managers. \
+`cordova.file.externalRootDirectory` : store to the root of the internal memory (=! SD card); visible by file managers.
+
+
 
 #### Internationalization (i18n) and Localization (l10n)
 [Ngx-translate (GitHub)](https://github.com/ngx-translate/core)\
