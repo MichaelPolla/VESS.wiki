@@ -47,7 +47,7 @@ See also : [cordova-plugin-camera](https://github.com/apache/cordova-plugin-came
 
 ##### File locations
 [Where to store files](https://github.com/apache/cordova-plugin-file#where-to-store-files)\
-**Android**
+**Android**\
 `Cordova.file.externalDataDirectory` : file:///storage/emulated/0/Android/data/com.ionicframework.vessXXXXXX/files ; visible by file managers. \
 `cordova.file.externalRootDirectory` : store to the root of the internal memory (=! SD card); visible by file managers.
 
