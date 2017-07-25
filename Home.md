@@ -107,3 +107,9 @@ Cleanup unnecessary files and optimize the local repository : `git gc`
 ___
 ### Markdown
 Markdown Cheat Sheet : https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
+___
+### Other tools
+
+#### MP4 to Gif conversion
+[EZ Gif](https://ezgif.com/)\
+Settings used : 320 x AUTO, 10 FPS
